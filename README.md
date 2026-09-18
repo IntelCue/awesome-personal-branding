@@ -19,7 +19,6 @@ The list is organized in the order the work happens. Most people start at "Writi
 - [Coaching and Communities](#coaching-and-communities)
 - [Guides and Playbooks](#guides-and-playbooks)
 - [Books](#books)
-- [Related Lists](#related-lists)
 
 ## Finding What to Say
 
