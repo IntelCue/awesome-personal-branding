@@ -19,6 +19,7 @@ The list is organized in the order the work happens. Most people start at "Writi
 - [Coaching and Communities](#coaching-and-communities)
 - [Guides and Playbooks](#guides-and-playbooks)
 - [Books](#books)
+- [Related Lists](#related-lists)
 
 ## Finding What to Say
 
@@ -64,7 +65,7 @@ Owning the audience instead of renting it.
 - [beehiiv](https://www.beehiiv.com) - Newsletter platform with referral programs, ad network and growth tooling.
 - [Kit](https://kit.com) - Email marketing built for creators, with automations and a creator network.
 - [Ghost](https://ghost.org) - Open-source publishing for newsletters and a site together, with memberships.
-- [Buttondown](https://buttondown.com) - Minimal newsletter tool with Markdown, an API and no tracking by default.
+- [Buttondown](https://buttondown.com) - Minimal newsletter tool with Markdown support and an API.
 - [Mailchimp](https://mailchimp.com) - Established email platform with templates, audiences and automations.
 
 ## Personal Websites and Link Pages
@@ -136,6 +137,12 @@ Being a guest is the fastest way to borrow an audience.
 - [Building a StoryBrand](https://openlibrary.org/search?q=Building+a+StoryBrand+Donald+Miller) - By Donald Miller. A messaging framework that makes the audience the hero.
 - [Crushing It!](https://openlibrary.org/search?q=Crushing+It+Gary+Vaynerchuk) - By Gary Vaynerchuk. Personal branding case studies across platforms.
 - [Everybody Writes](https://openlibrary.org/search?q=Everybody+Writes+Ann+Handley) - By Ann Handley. A practical guide to writing well online.
+
+## Related Lists
+
+- [Competitive Intelligence](https://github.com/IntelCue/awesome-competitive-intelligence#readme) - Gathering and analyzing information about competitors and markets.
+- [Market Intelligence](https://github.com/IntelCue/awesome-market-intelligence#readme) - Understanding the size, direction and participants of a market.
+- [Content Marketing](https://github.com/IntelCue/awesome-content-marketing#readme) - Planning, creating and distributing content that earns an audience.
 
 ## Contributing
 
