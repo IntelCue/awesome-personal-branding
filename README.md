@@ -35,6 +35,7 @@ The input layer. A personal brand is built by being early and specific about thi
 - [Feedly](https://feedly.com) - Follow the blogs and publications your audience reads in one place.
 - [Hacker News](https://news.ycombinator.com) - What a technical audience is discussing and arguing about today.
 - [Product Hunt](https://www.producthunt.com) - Daily product launches, a steady source of things to have an opinion on.
+- [Surfolks](https://surfolks.com) - Follow up to 50 people on LinkedIn and X and read their public posts in one focused feed.
 
 ## Writing and Voice
 
