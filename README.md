@@ -50,6 +50,7 @@ The input layer. A personal brand is built by being early and specific about thi
 - [Taplio](https://taplio.com) - All-in-one: drafting, carousels, a library of high-performing posts, scheduling and analytics.
 - [AuthoredUp](https://authoredup.com) - Exact feed preview on desktop and mobile, opening and closing line libraries, post analytics.
 - [LinkedIn Marketing Blog](https://www.linkedin.com/business/marketing/blog) - LinkedIn's own guidance on what the platform rewards.
+- [Lead Scorer](https://lead-scorer.com/mcp-server) - Turn market research into an editorial backlog and use an MCP client to draft and schedule LinkedIn posts after approval (early access).
 
 ## X (Twitter)
 
