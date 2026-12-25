@@ -126,6 +126,7 @@ Being a guest is the fastest way to borrow an audience.
 - [What to Post on LinkedIn When You Have No News of Your Own](https://www.intelcue.ai/blog/what-to-post-on-linkedin-no-news) - Nine kinds of market event that reliably turn into posts.
 - [Why AI-Written LinkedIn Posts Sound Generic](https://www.intelcue.ai/blog/why-ai-linkedin-posts-sound-generic) - The flat output is a faithful reflection of a flat input.
 - [Backlinko Content Marketing Hub](https://backlinko.com/hub/content) - Long-form guides on content strategy, promotion and writing.
+- [One Draft, Three Versions](https://drapub.com/docs/best-practices/reuse-across-channels/#draft-example) - A worked example of adapting one paragraph into an X thread, a YouTube opening and an Instagram carousel while checking the facts.
 
 ## Books
 
