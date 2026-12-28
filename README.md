@@ -109,6 +109,7 @@ Being a guest is the fastest way to borrow an audience.
 - [Hootsuite](https://www.hootsuite.com) - Team-oriented scheduling, listening and reporting.
 - [Later](https://later.com) - Visual-first scheduling, strongest on Instagram and TikTok.
 - [Planable](https://planable.io) - Collaborative content calendar with approval workflows.
+- [Sofia](https://www.sofia-post.com/en) - Draft captions from photos and schedule social posts through WhatsApp.
 
 ## Coaching and Communities
 
